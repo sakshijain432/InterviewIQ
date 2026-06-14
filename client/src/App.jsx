@@ -2,6 +2,7 @@ import React from 'react'
 import {Route,Routes} from 'react-router-dom'
 import Home from './pages/Home.jsx'
 import Auth from './pages/Auth.jsx'
+import InterviewPage from './pages/InterviewPage.jsx'
 import axios from 'axios'
 import { useEffect } from 'react'
 import { useDispatch } from 'react-redux'
@@ -28,6 +29,7 @@ function App() {
     <Routes>
       <Route path='/' element={<Home/>}  />
        <Route path='/auth' element={<Auth/>}  />
+       <Route path='/interview' element={<InterviewPage/>}  />
     </Routes>
   )
 }
